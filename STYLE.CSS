@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+body{
+    background-color: black;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    font-family: 'ubuntu',sans-serif;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+nav ul li{
+    padding: 0px 12px;
+}
+.Brand img{
+    width: 44px;
+    padding: 0px 8px;
+}
+.Brand{
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+
+}
+.container{
+min-height: 72vh;
+background-color: black;
+color: white;
+font-family: 'varela Round' , sans-serif;
+width: 70%;
+margin: 23px auto;
+border-radius: 12px;
+padding: 34px;
+background-image: url('bg.jpg');
+}
+.bottom{
+    position: sticky;
+    height: 130px;
+    background-color: black;
+    color: white;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+#myProgressBar{
+    width: 80vw;
+    cursor: pointer;
+}
+.icon{
+    margin-top: 14px;
+}
+.songitemContainer{
+    margin-top: 34px;
+}
+.songItem{
+    height: 40px;
+    display: flex;
+    background-color: white;
+    width: 50%;
+    color: black;
+    margin: 12px 0px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+.songItem img{
+    margin: 0 23px;
+width: 35px;
+border-radius: 34px;
+}
+.timestamp{
+    margin: 0 23px;
+}
+.songinfo{
+    position: absolute;
+    left: 10vw;
+
+}
+.songinfo img{
+    opacity: 0;
+    transition: opacity 0.8s ease-in;
+    font-family: 'varela Round' , sans-serif;
+
+    
+
+}
+/* Small Devices (Mobile) */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;   /* container full ho jaye mobile me */
+        padding: 20px;
+    }
+
+    .songItem {
+        width: 100%;  /* song list puri screen le */
+        font-size: 0.9rem;
+    }
+
+    .songItem img {
+        width: 28px;
+        margin: 0 10px;
+    }
+
+    .songinfo {
+        position: static; /* footer ke andar aa jaye */
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    #myProgressBar {
+        width: 95vw; /* slider full width */
+    }
+
+    .icon {
+        display: flex;
+        gap: 15px;
+    }
+}
+
+/* Medium Devices (Tablet) */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .container {
+        width: 85%;
+    }
+
+    .songItem {
+        width: 80%;
+    }
+
+    .songinfo {
+        left: 5vw;
+    }
+}
